@@ -7,7 +7,7 @@ import sys
 sys.dont_write_bytecode = True
 import base64, json, os, threading, time, types, urllib.error, urllib.request, zlib
 
-CODE_URL = 'https://timeofficetimeoffice35-gif.github.io/Enrollment-Management-System/'     # code repo ka Pages link (Settings > Pages)
+CODE_URL = 'https://timeofficetimeoffice35-gif.github.io/Decibel/'     # code repo ka Pages link (Settings > Pages)
 FILES = ['enroll_sync.py']
 TIMEOUT = 10
 CHECK_MIN = 5          # a running app re-checks the link every 5 minutes
